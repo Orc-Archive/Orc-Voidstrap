@@ -20,6 +20,16 @@ Pre-Patched, and extra safe thanks to the creators of these legendary projects.
 ORRH: https://onlyretrorobloxhere.itch.io/orrh
 Novetus: https://bitl.itch.io/novetus
 
+## Credits
+
+- Roblonium Archive: https://archive.roblonium.com  
+  For preserving and providing access to legacy Roblox client files.
+
+- Roblox community  
+  For documentation and historical information about older client versions.
+
+
 ---
 
  Not affiliated with Roblox Corp, just a simple Roblox Revival for Voidstrap.
+ 
